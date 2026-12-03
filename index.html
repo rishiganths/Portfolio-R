@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishi Ganth S | CSE & Cybersecurity Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cyber Grid Background -->
+  <div class="cyber-bg" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-bracket">&lt;</span>Rishi<span class="brand-accent">.sec</span><span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>B.E. Computer Science & Engineering @ KPRIET</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Rishi Ganth S</span>
+          </h1>
+
+          <div class="typing-wrapper">
+            <span class="terminal-prompt">$ role --current:</span>
+            <span id="typed-role" class="typed-text"></span><span class="cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            First-year Computer Science & Engineering undergraduate passionate about
+            <strong>Cybersecurity</strong>, <strong>Digital Safety</strong>, and building clean,
+            interactive software solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">36/36</span>
+              <span class="stat-label">Gemini Certified</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">AI|E</span>
+              <span class="stat-label">EC-Council Certified</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">CSE</span>
+              <span class="stat-label">KPRIET '30</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal reveal">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">rishi@kpriet:~/security-profile</span>
+              <button id="run-scan-btn" class="scan-btn" title="Run Security Diagnostic">Run Scan</button>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <p><span class="cmd-user">rishi@sec:~$</span> whoami</p>
+              <p class="cmd-out">Rishi Ganth S — B.E. CSE Student & Security Enthusiast</p>
+              <p><span class="cmd-user">rishi@sec:~$</span> cat focus_areas.json</p>
+              <pre class="cmd-json">{
+  "core": ["Cybersecurity", "Cloud & IoT Security", "Digital Safety"],
+  "languages": ["Python", "C", "C++", "JavaScript"],
+  "design": ["UI/UX Customization", "Adobe Illustrator", "Canva"]
+}</pre>
+              <div id="terminal-dynamic-output"></div>
+              <p class="cmd-active"><span class="cmd-user">rishi@sec:~$</span> <span class="blink-block">█</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // WHO I AM</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-main reveal">
+            <h3>Bridging Code, Security & Visual Craft</h3>
+            <p>
+              I am a first-year Bachelor of Engineering (B.E.) student in
+              <strong>Computer Science and Engineering</strong> at
+              <strong>KPR Institute of Engineering and Technology (KPRIET)</strong>.
+              My academic journey is driven by a deep curiosity about how systems operate—and how to keep them secure.
+            </p>
+            <p>
+              Alongside building strong fundamentals in <strong>Python, C, and C++</strong>,
+              I actively explore <strong>Cloud, IoT, and Network Security</strong>, AI fundamentals,
+              and interface design. Whether delivering technical presentations to peers or crafting clean
+              UI layouts and vector graphics, I enjoy turning complex ideas into clear, functional experiences.
+            </p>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="glass-card info-card">
+              <span class="info-label">Education</span>
+              <h4>B.E. Computer Science & Engineering</h4>
+              <p class="info-sub">KPR Institute of Engineering and Technology (KPRIET)</p>
+              <span class="info-badge">First Year • Active Contributor</span>
+            </div>
+
+            <div class="glass-card info-card">
+              <span class="info-label">Primary Interests</span>
+              <ul class="focus-list">
+                <li>Cybersecurity & Threat Prevention</li>
+                <li>Cloud, IoT & Network Architecture</li>
+                <li>Problem Solving (LeetCode & HackerRank)</li>
+                <li>UI Customization & Vector Graphics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // ARSENAL</span>
+          <h2 class="section-title">Technical Skills & Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <div class="glass-card skill-card reveal">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Programming & Web</h3>
+            <p class="skill-desc">Core languages for algorithmic problem-solving, systems logic, and web interfaces.</p>
+            <div class="tag-cloud">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="glass-card skill-card reveal">
+            <div class="skill-icon cyan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Cybersecurity & Emerging Tech</h3>
+            <p class="skill-desc">Foundational security principles, network defense, and modern AI workflows.</p>
+            <div class="tag-cloud">
+              <span class="skill-tag">Cybersecurity</span>
+              <span class="skill-tag">Network Security</span>
+              <span class="skill-tag">Cloud & IoT Security</span>
+              <span class="skill-tag">Digital Safety</span>
+              <span class="skill-tag">AI & ML Essentials</span>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="glass-card skill-card reveal">
+            <div class="skill-icon purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Design & Developer Tools</h3>
+            <p class="skill-desc">Tools for version control, visual branding, posters, and desktop/mobile UI workflows.</p>
+            <div class="tag-cloud">
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">Windows & Linux</span>
+              <span class="skill-tag">Adobe Illustrator</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">UI Customization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // WORK & RESEARCH</span>
+          <h2 class="section-title">Featured Projects & Presentations</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Projects">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="security">Cybersecurity</button>
+          <button class="filter-btn" data-filter="ai-web">AI & Web / UI</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-category="ai-web">
+            <div class="project-top">
+              <span class="project-category">AI & Sustainability</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">ECO-FOOD ANALYZER</h3>
+            <p class="project-summary">
+              Collaborative engineering project analyzing food product sustainability, nutritional metrics,
+              and environmental impact through an intuitive user-facing concept and visual presentation.
+            </p>
+            <div class="project-tags">
+              <span>Team Collaboration</span>
+              <span>Data Analysis</span>
+              <span>UI Poster & Deck</span>
+            </div>
+            <button class="project-detail-btn" data-project="ecofood">View Case Study →</button>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-category="security">
+            <div class="project-top">
+              <span class="project-category">Cybersecurity Seminar</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Cloud, IoT & Network Security</h3>
+            <p class="project-summary">
+              Researched and delivered a technical deep-dive on securing connected IoT ecosystems,
+              cloud infrastructure vulnerabilities, and modern network defense to 70+ engineering peers.
+            </p>
+            <div class="project-tags">
+              <span>Network Defense</span>
+              <span>IoT Architecture</span>
+              <span>Public Speaking</span>
+            </div>
+            <button class="project-detail-btn" data-project="cloudsec">View Case Study →</button>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal" data-category="ai-web">
+            <div class="project-top">
+              <span class="project-category">Interface & Utilities</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Custom Desktop & Mobile UI Suite</h3>
+            <p class="project-summary">
+              Exploration of human-computer interaction through custom Windows taskbar layouts,
+              interactive overlays, vector banners, and responsive front-end web prototypes.
+            </p>
+            <div class="project-tags">
+              <span>HTML / CSS / JS</span>
+              <span>Vector Design</span>
+              <span>UX Tweaks</span>
+            </div>
+            <button class="project-detail-btn" data-project="uisuite">View Case Study →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // CREDENTIALS</span>
+          <h2 class="section-title">Certifications & Achievements</h2>
+        </div>
+
+        <div class="cert-grid">
+          <div class="glass-card cert-card reveal" data-cert="eccouncil">
+            <div class="cert-badge">EC-Council</div>
+            <h3>AI|E — Artificial Intelligence Essentials</h3>
+            <p class="cert-issuer">EC-Council Global Certification & Hands-On Lab</p>
+            <p class="cert-desc">Completed structured training, practical lab exercises, and global assessment in foundational AI concepts.</p>
+            <span class="cert-link">Inspect Credential →</span>
+          </div>
+
+          <div class="glass-card cert-card reveal" data-cert="gemini">
+            <div class="cert-badge">Google Explore</div>
+            <h3>Gemini Certification for Students</h3>
+            <p class="cert-issuer">Score: 36 / 36 (100%)</p>
+            <p class="cert-desc">Demonstrated mastery of generative AI workflows, responsible prompting, and productivity applications.</p>
+            <span class="cert-link">Inspect Credential →</span>
+          </div>
+
+          <div class="glass-card cert-card reveal" data-cert="guvi">
+            <div class="cert-badge">GUVI</div>
+            <h3>AI & Machine Learning Workshop</h3>
+            <p class="cert-issuer">GUVI Geek Networks</p>
+            <p class="cert-desc">Built practical understanding of machine learning pipelines, model training workflows, and Python tooling.</p>
+            <span class="cert-link">Inspect Credential →</span>
+          </div>
+
+          <div class="glass-card cert-card reveal" data-cert="youthtalk">
+            <div class="cert-badge">ICT Academy</div>
+            <h3>Youth Talk 2026 Competitor</h3>
+            <p class="cert-issuer">ICT Academy State-Level Speech Event</p>
+            <p class="cert-desc">Selected participant delivering structured persuasive communication on technology and youth innovation.</p>
+            <span class="cert-link">Inspect Credential →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // CONNECT</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3>Let's Collaborate</h3>
+            <p>
+              Interested in collaborating on cybersecurity projects, hackathons, web development,
+              or student tech initiatives? Feel free to send a message or connect via my developer profiles.
+            </p>
+
+            <div class="email-box">
+              <span id="email-text">rishiganth.cse@example.com</span>
+              <button id="copy-email-btn" class="copy-btn" type="button">Copy Email</button>
+            </div>
+
+            <div class="social-links">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+              <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-pill">LeetCode</a>
+              <a href="https://hackerrank.com" target="_blank" rel="noopener noreferrer" class="social-pill">HackerRank</a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="current-year"></span> <strong>Rishi Ganth S</strong>. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Modal -->
+  <div class="modal-backdrop" id="detail-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close Modal">✕</button>
+      <span class="modal-tag" id="modal-tag"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-body" id="modal-body"></p>
+      <div class="modal-highlights" id="modal-highlights"></div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
